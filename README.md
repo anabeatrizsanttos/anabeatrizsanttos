@@ -1,11 +1,11 @@
 # Ana Beatriz Santos Frascarelli
 **`Analista de dados em constante evolução`** 
 
-Me chamo Ana Beatriz, tenho 29 anos e sou natural do estado de São Paulo. Sou formada em Ciências Biológicas pela UNESP Bauru, Pedagogia pela UNIMES e atualmente estou em formação em Ciências de Dados pela UNINTER Internacional.
+Olá, me chamo Ana Beatriz, tenho 29 anos e sou natural do estado de São Paulo. Sou formada em Ciências Biológicas pela UNESP Bauru, Pedagogia pela UNIMES e atualmente estou em formação em Ciências de Dados pela UNINTER Internacional.
 
-Sou movida pelo conhecimento e estou sempre em busca de desenvolver novas habilidades. Após quase 10 anos na área da educação, onde pude contribuir diretamente na evolução de mais de 100 alunos e alunas, estou me aprofundando na área da tecnologia e dos dados. 
+Sou movida pelo conhecimento e estou sempre em busca de desenvolver novas habilidades. Após quase 10 anos na área da educação, impactando diretamente a vida de centenas de estudantes, a crescente evolução da tecnologia me chamou atenção pela possibilidade de impactar ainda mais pessoas! Desde então, estou me aprofundando na área da análise de dados, ciência de dados e linguagens de programação. 
 
-A crescente evolução da tecnologia me chamou atenção pelas possibilidades de seu impacto positivo na vida de milhares de pessoas, quero fazer parte dessa revolução e ajudar a tornar nosso mundo melhor através dos dados. 
+Seja bem-vindo(a) ao meu repositório, aqui colocarei projetos pessoais, meu portfólio profissional e outros projetos que achar interessante compartilhar.
 
 ---
 
